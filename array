@@ -1,0 +1,15 @@
+include <iostream>
+using namespace std;
+
+int main() {
+    int a[5] = {10, 20, 50, 35, 12};
+    int maxval=a[0];
+    for (int i=1;i<5;i++){
+        if(a[i]>maxval){
+    maxval=a[i];
+    }
+    cout<<maxval<<endl;
+   
+  }
+    return 0;
+} 
