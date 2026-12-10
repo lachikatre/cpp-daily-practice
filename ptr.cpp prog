@@ -1,0 +1,15 @@
+#include<iostream>
+using namespace std;
+void increasebyten (int *p);
+int main()
+{
+int *p;
+int x =90;
+    cout<<"the value of x before is " <<x<< endl;
+increasebyten (&x);
+    cout <<"the value of x after is " <<x <<endl;
+ return 0;
+}
+void increasebyten (int *p){
+ *p = *p + 10;
+ }
